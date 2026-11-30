@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.wrangler/
+.sites-runtime/
+.runtime/
+supabase/.temp/
+__pycache__/
+*.py[cod]
+.*-inspect.tmp
+*.log

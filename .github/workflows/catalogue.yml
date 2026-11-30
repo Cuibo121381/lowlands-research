@@ -1,0 +1,90 @@
+name: Update and publish vacancies
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '19 5 * * *'
+  workflow_dispatch:
+
+permissions: {}
+concurrency:
+  group: production-catalogue
+  cancel-in-progress: false
+
+jobs:
+  catalogue:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    outputs:
+      revision: ${{ steps.revision.outputs.sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Refresh the public feed
+        if: github.event_name != 'push'
+        run: python scripts/sync_jobs.py
+      - name: Validate the publication
+        run: python scripts/check_feed.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci --no-fund --no-audit
+      - name: Build the GitHub Pages preview
+        env:
+          VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_PUBLISHABLE_KEY: ${{ vars.VITE_SUPABASE_PUBLISHABLE_KEY }}
+          REPOSITORY_NAME: ${{ github.event.repository.name }}
+        run: npm run build -- --base="/$REPOSITORY_NAME/"
+      - name: Save the checked snapshot for the next sync and Cloudflare build
+        run: |
+          git add public/data/jobs.json
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh Dutch research vacancies'
+            git push origin HEAD:main
+          fi
+      - name: Record catalogue revision
+        id: revision
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+
+  deploy-preview:
+    needs: catalogue
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deploy
+
+  publish-database:
+    if: vars.VITE_SUPABASE_URL != ''
+    needs: catalogue
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.catalogue.outputs.revision }}
+          persist-credentials: false
+      - name: Publish public metadata to Supabase
+        env:
+          SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: python scripts/publish_jobs.py
