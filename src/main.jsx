@@ -362,7 +362,13 @@ function App() {
       </div>
     </main>
     <footer className="site-footer"><div className="shell"><span>低地研职 <span lang="en">/ Lowlands Research</span></span>
-      {data?.sources?.length > 0 && <details className="source-list"><summary>数据来源（{data.sources.length}）</summary><ul>{data.sources.map(source => <li key={source.url || source.name}>{safeLink(source.url) ? <a href={safeLink(source.url)} target="_blank" rel="noopener noreferrer">{source.name}</a> : source.name}</li>)}</ul></details>}
+      {data?.sources?.length > 0 && <details className="source-list">
+        <summary>数据来源（{data.sources.length}）{data.sources.some(source => source.status === "error") && " · 部分更新延迟"}</summary>
+        <ul>{data.sources.map(source => <li key={source.url || source.name}>
+          {safeLink(source.url) ? <a href={safeLink(source.url)} target="_blank" rel="noopener noreferrer">{source.name}</a> : source.name}
+          {source.status === "error" && " · 暂时使用上次核实的数据"}
+        </li>)}</ul>
+      </details>}
     </div></footer>
     {login !== null && <LoginDialog target={login} close={() => setLogin(null)} />}
   </>;
