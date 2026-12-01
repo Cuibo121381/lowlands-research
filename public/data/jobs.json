@@ -1,39 +1,26 @@
 {
-  "updated_at": "2026-11-30T09:46:20+00:00",
+  "updated_at": "2026-12-01T23:56:56+00:00",
   "sources": [
     {
       "name": "TU/e",
       "url": "https://tue.varbi.com/en/",
       "status": "ok",
-      "checked_at": "2026-11-30T09:46:20+00:00"
+      "checked_at": "2026-12-01T23:56:56+00:00"
     },
     {
       "name": "Werken voor Nederland",
       "url": "https://www.werkenvoornederland.nl/vacatures",
       "status": "ok",
-      "checked_at": "2026-11-30T09:46:20+00:00"
+      "checked_at": "2026-12-01T23:56:56+00:00"
     },
     {
       "name": "INSPIRE Jobs",
       "url": "https://inspirehep.net/jobs",
       "status": "ok",
-      "checked_at": "2026-11-30T09:46:20+00:00"
+      "checked_at": "2026-12-01T23:56:56+00:00"
     }
   ],
   "jobs": [
-    {
-      "id": "gov:def-2026-5113",
-      "title": "Promovendus FMW",
-      "city": "Breda",
-      "institution": "Ministerie van Defensie",
-      "country": "NL",
-      "kind": "phd",
-      "url": "https://www.werkenvoornederland.nl/vacatures/promovendus-fmw-DEF-2026-5113",
-      "source": "Werken voor Nederland",
-      "deadline": "2026-11-30",
-      "first_seen": "2026-11-30T09:41:26+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
-    },
     {
       "id": "gov:rivm-2026-5489",
       "title": "Post-doc: Data scientist cellular & humoral immunology",
@@ -45,7 +32,7 @@
       "source": "Werken voor Nederland",
       "deadline": "2026-12-08",
       "first_seen": "2026-11-30T09:41:26+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
+      "last_verified": "2026-12-01T23:56:56+00:00"
     },
     {
       "id": "inspire:3213122",
@@ -59,7 +46,7 @@
       "deadline": "2026-12-15",
       "field": "hep-ex hep-ph",
       "first_seen": "2026-11-30T09:41:26+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
+      "last_verified": "2026-12-01T23:56:56+00:00"
     },
     {
       "id": "inspire:3227335",
@@ -73,7 +60,7 @@
       "deadline": "2026-12-15",
       "field": "astro-ph",
       "first_seen": "2026-11-30T09:41:26+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
+      "last_verified": "2026-12-01T23:56:56+00:00"
     },
     {
       "id": "inspire:3230869",
@@ -87,7 +74,7 @@
       "deadline": "2026-12-16",
       "field": "hep-th",
       "first_seen": "2026-11-30T09:41:26+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
+      "last_verified": "2026-12-01T23:56:56+00:00"
     },
     {
       "id": "tue:902277",
@@ -100,7 +87,7 @@
       "source": "TU/e",
       "deadline": "2026-12-13",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
+      "last_verified": "2026-12-01T23:56:56+00:00"
     },
     {
       "id": "tue:965041",
@@ -113,7 +100,7 @@
       "source": "TU/e",
       "deadline": "2026-12-31",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
+      "last_verified": "2026-12-01T23:56:56+00:00"
     },
     {
       "id": "tue:979548",
@@ -126,7 +113,7 @@
       "source": "TU/e",
       "deadline": "2026-12-13",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
+      "last_verified": "2026-12-01T23:56:56+00:00"
     },
     {
       "id": "tue:982275",
@@ -137,9 +124,9 @@
       "url": "https://tue.varbi.com/en/what:job/jobID:982275/",
       "institution": "Eindhoven University of Technology",
       "source": "TU/e",
-      "deadline": "2026-12-01",
+      "deadline": "2026-12-15",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
+      "last_verified": "2026-12-01T23:56:56+00:00"
     },
     {
       "id": "tue:982290",
@@ -152,20 +139,7 @@
       "source": "TU/e",
       "deadline": "2026-12-15",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
-    },
-    {
-      "id": "tue:985760",
-      "title": "PhD in Bioreactor-based preservation of human heart valves",
-      "city": "Eindhoven",
-      "country": "NL",
-      "kind": "phd",
-      "url": "https://tue.varbi.com/en/what:job/jobID:985760/",
-      "institution": "Eindhoven University of Technology",
-      "source": "TU/e",
-      "deadline": "2026-11-30",
-      "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
+      "last_verified": "2026-12-01T23:56:56+00:00"
     },
     {
       "id": "tue:986007",
@@ -178,7 +152,7 @@
       "source": "TU/e",
       "deadline": "2026-12-02",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
+      "last_verified": "2026-12-01T23:56:56+00:00"
     },
     {
       "id": "tue:986306",
@@ -191,7 +165,7 @@
       "source": "TU/e",
       "deadline": "2026-12-02",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
+      "last_verified": "2026-12-01T23:56:56+00:00"
     },
     {
       "id": "tue:986313",
@@ -204,7 +178,7 @@
       "source": "TU/e",
       "deadline": "2026-12-02",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
+      "last_verified": "2026-12-01T23:56:56+00:00"
     },
     {
       "id": "tue:987064",
@@ -217,7 +191,7 @@
       "source": "TU/e",
       "deadline": "2026-12-04",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
+      "last_verified": "2026-12-01T23:56:56+00:00"
     },
     {
       "id": "tue:987203",
@@ -230,7 +204,7 @@
       "source": "TU/e",
       "deadline": "2026-12-04",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
+      "last_verified": "2026-12-01T23:56:56+00:00"
     },
     {
       "id": "tue:987320",
@@ -243,7 +217,7 @@
       "source": "TU/e",
       "deadline": "2026-12-04",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
+      "last_verified": "2026-12-01T23:56:56+00:00"
     },
     {
       "id": "tue:988332",
@@ -256,7 +230,7 @@
       "source": "TU/e",
       "deadline": "2026-12-07",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
+      "last_verified": "2026-12-01T23:56:56+00:00"
     },
     {
       "id": "tue:988335",
@@ -269,7 +243,7 @@
       "source": "TU/e",
       "deadline": "2026-12-07",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
+      "last_verified": "2026-12-01T23:56:56+00:00"
     },
     {
       "id": "tue:988336",
@@ -282,7 +256,7 @@
       "source": "TU/e",
       "deadline": "2026-12-07",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
+      "last_verified": "2026-12-01T23:56:56+00:00"
     },
     {
       "id": "tue:988634",
@@ -295,7 +269,7 @@
       "source": "TU/e",
       "deadline": "2026-12-20",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
+      "last_verified": "2026-12-01T23:56:56+00:00"
     },
     {
       "id": "tue:988671",
@@ -308,7 +282,7 @@
       "source": "TU/e",
       "deadline": "2026-12-20",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
+      "last_verified": "2026-12-01T23:56:56+00:00"
     },
     {
       "id": "tue:989670",
@@ -321,7 +295,7 @@
       "source": "TU/e",
       "deadline": "2026-12-11",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
+      "last_verified": "2026-12-01T23:56:56+00:00"
     },
     {
       "id": "tue:989684",
@@ -334,7 +308,7 @@
       "source": "TU/e",
       "deadline": "2026-12-11",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
+      "last_verified": "2026-12-01T23:56:56+00:00"
     },
     {
       "id": "tue:991163",
@@ -347,20 +321,7 @@
       "source": "TU/e",
       "deadline": "2026-12-16",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
-    },
-    {
-      "id": "tue:991492",
-      "title": "Postdoc In Human-Centered AI, Accessibility and Sign Language Technology",
-      "city": "Eindhoven",
-      "country": "NL",
-      "kind": "postdoc",
-      "url": "https://tue.varbi.com/en/what:job/jobID:991492/",
-      "institution": "Eindhoven University of Technology",
-      "source": "TU/e",
-      "deadline": "2026-11-30",
-      "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
+      "last_verified": "2026-12-01T23:56:56+00:00"
     },
     {
       "id": "tue:992039",
@@ -373,7 +334,7 @@
       "source": "TU/e",
       "deadline": "2026-12-17",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
+      "last_verified": "2026-12-01T23:56:56+00:00"
     },
     {
       "id": "tue:992846",
@@ -386,7 +347,7 @@
       "source": "TU/e",
       "deadline": "2026-12-19",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
+      "last_verified": "2026-12-01T23:56:56+00:00"
     },
     {
       "id": "tue:993020",
@@ -399,7 +360,7 @@
       "source": "TU/e",
       "deadline": "2026-12-19",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
+      "last_verified": "2026-12-01T23:56:56+00:00"
     },
     {
       "id": "tue:993022",
@@ -412,7 +373,7 @@
       "source": "TU/e",
       "deadline": "2026-12-19",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
+      "last_verified": "2026-12-01T23:56:56+00:00"
     },
     {
       "id": "tue:994060",
@@ -425,7 +386,7 @@
       "source": "TU/e",
       "deadline": "2026-12-13",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
+      "last_verified": "2026-12-01T23:56:56+00:00"
     },
     {
       "id": "tue:995635",
@@ -438,7 +399,59 @@
       "source": "TU/e",
       "deadline": "2026-12-27",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-11-30T09:46:20+00:00"
+      "last_verified": "2026-12-01T23:56:56+00:00"
+    },
+    {
+      "id": "tue:997006",
+      "title": "Postdoc In Cyber-Physical Wireless Security",
+      "city": "Eindhoven",
+      "country": "NL",
+      "kind": "postdoc",
+      "url": "https://tue.varbi.com/en/what:job/jobID:997006/",
+      "institution": "Eindhoven University of Technology",
+      "source": "TU/e",
+      "deadline": "2027-01-03",
+      "first_seen": "2026-12-01T23:56:56+00:00",
+      "last_verified": "2026-12-01T23:56:56+00:00"
+    },
+    {
+      "id": "tue:997007",
+      "title": "PhD in IoT Security",
+      "city": "Eindhoven",
+      "country": "NL",
+      "kind": "phd",
+      "url": "https://tue.varbi.com/en/what:job/jobID:997007/",
+      "institution": "Eindhoven University of Technology",
+      "source": "TU/e",
+      "deadline": "2027-01-03",
+      "first_seen": "2026-12-01T23:56:56+00:00",
+      "last_verified": "2026-12-01T23:56:56+00:00"
+    },
+    {
+      "id": "tue:997009",
+      "title": "3 PhD Positions in Intelligent Materials",
+      "city": "Eindhoven",
+      "country": "NL",
+      "kind": "phd",
+      "url": "https://tue.varbi.com/en/what:job/jobID:997009/",
+      "institution": "Eindhoven University of Technology",
+      "source": "TU/e",
+      "deadline": "2027-03-01",
+      "first_seen": "2026-12-01T23:56:56+00:00",
+      "last_verified": "2026-12-01T23:56:56+00:00"
+    },
+    {
+      "id": "tue:997021",
+      "title": "3 PhD Positions in Formulation and Processing of Multilayer Polymer Coatings",
+      "city": "Eindhoven",
+      "country": "NL",
+      "kind": "phd",
+      "url": "https://tue.varbi.com/en/what:job/jobID:997021/",
+      "institution": "Eindhoven University of Technology",
+      "source": "TU/e",
+      "deadline": "2027-03-01",
+      "first_seen": "2026-12-01T23:56:56+00:00",
+      "last_verified": "2026-12-01T23:56:56+00:00"
     }
   ]
 }
