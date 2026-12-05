@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-04T05:59:46+00:00",
+  "updated_at": "2026-12-05T14:25:56+00:00",
   "sources": [
     {
       "name": "TU/e",
       "url": "https://tue.varbi.com/en/",
       "status": "ok",
-      "checked_at": "2026-12-04T05:59:46+00:00"
+      "checked_at": "2026-12-05T14:25:56+00:00"
     },
     {
       "name": "Werken voor Nederland",
       "url": "https://www.werkenvoornederland.nl/vacatures",
       "status": "ok",
-      "checked_at": "2026-12-04T05:59:46+00:00"
+      "checked_at": "2026-12-05T14:25:56+00:00"
     },
     {
       "name": "INSPIRE Jobs",
       "url": "https://inspirehep.net/jobs",
       "status": "ok",
-      "checked_at": "2026-12-04T05:59:46+00:00"
+      "checked_at": "2026-12-05T14:25:56+00:00"
     }
   ],
   "jobs": [
@@ -32,7 +32,7 @@
       "source": "Werken voor Nederland",
       "deadline": "2026-12-08",
       "first_seen": "2026-11-30T09:41:26+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
+      "last_verified": "2026-12-05T14:25:56+00:00"
     },
     {
       "id": "gov:rivm-2026-5829",
@@ -45,7 +45,7 @@
       "source": "Werken voor Nederland",
       "deadline": "2026-12-16",
       "first_seen": "2026-12-04T05:59:46+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
+      "last_verified": "2026-12-05T14:25:56+00:00"
     },
     {
       "id": "inspire:3213122",
@@ -59,7 +59,7 @@
       "deadline": "2026-12-15",
       "field": "hep-ex hep-ph",
       "first_seen": "2026-11-30T09:41:26+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
+      "last_verified": "2026-12-05T14:25:56+00:00"
     },
     {
       "id": "inspire:3227335",
@@ -73,7 +73,7 @@
       "deadline": "2026-12-15",
       "field": "astro-ph",
       "first_seen": "2026-11-30T09:41:26+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
+      "last_verified": "2026-12-05T14:25:56+00:00"
     },
     {
       "id": "inspire:3230869",
@@ -87,7 +87,7 @@
       "deadline": "2026-12-16",
       "field": "hep-th",
       "first_seen": "2026-11-30T09:41:26+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
+      "last_verified": "2026-12-05T14:25:56+00:00"
     },
     {
       "id": "tue:902277",
@@ -100,7 +100,7 @@
       "source": "TU/e",
       "deadline": "2026-12-13",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
+      "last_verified": "2026-12-05T14:25:56+00:00"
     },
     {
       "id": "tue:965041",
@@ -113,7 +113,7 @@
       "source": "TU/e",
       "deadline": "2026-12-31",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
+      "last_verified": "2026-12-05T14:25:56+00:00"
     },
     {
       "id": "tue:979548",
@@ -126,7 +126,7 @@
       "source": "TU/e",
       "deadline": "2026-12-13",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
+      "last_verified": "2026-12-05T14:25:56+00:00"
     },
     {
       "id": "tue:982275",
@@ -139,7 +139,7 @@
       "source": "TU/e",
       "deadline": "2026-12-15",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
+      "last_verified": "2026-12-05T14:25:56+00:00"
     },
     {
       "id": "tue:982290",
@@ -152,7 +152,7 @@
       "source": "TU/e",
       "deadline": "2026-12-15",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
+      "last_verified": "2026-12-05T14:25:56+00:00"
     },
     {
       "id": "tue:987064",
@@ -163,35 +163,9 @@
       "url": "https://tue.varbi.com/en/what:job/jobID:987064/",
       "institution": "Eindhoven University of Technology",
       "source": "TU/e",
-      "deadline": "2026-12-04",
+      "deadline": "2027-01-15",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
-    },
-    {
-      "id": "tue:987203",
-      "title": "PhD in Fair Distributed Optimization and Control of Large-Scale Networked Systems",
-      "city": "Eindhoven",
-      "country": "NL",
-      "kind": "phd",
-      "url": "https://tue.varbi.com/en/what:job/jobID:987203/",
-      "institution": "Eindhoven University of Technology",
-      "source": "TU/e",
-      "deadline": "2026-12-04",
-      "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
-    },
-    {
-      "id": "tue:987320",
-      "title": "PhD in Efficient Online Optimization",
-      "city": "Eindhoven",
-      "country": "NL",
-      "kind": "phd",
-      "url": "https://tue.varbi.com/en/what:job/jobID:987320/",
-      "institution": "Eindhoven University of Technology",
-      "source": "TU/e",
-      "deadline": "2026-12-04",
-      "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
+      "last_verified": "2026-12-05T14:25:56+00:00"
     },
     {
       "id": "tue:988332",
@@ -204,7 +178,7 @@
       "source": "TU/e",
       "deadline": "2026-12-07",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
+      "last_verified": "2026-12-05T14:25:56+00:00"
     },
     {
       "id": "tue:988335",
@@ -217,7 +191,7 @@
       "source": "TU/e",
       "deadline": "2026-12-07",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
+      "last_verified": "2026-12-05T14:25:56+00:00"
     },
     {
       "id": "tue:988336",
@@ -230,7 +204,7 @@
       "source": "TU/e",
       "deadline": "2026-12-07",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
+      "last_verified": "2026-12-05T14:25:56+00:00"
     },
     {
       "id": "tue:988634",
@@ -243,7 +217,7 @@
       "source": "TU/e",
       "deadline": "2026-12-20",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
+      "last_verified": "2026-12-05T14:25:56+00:00"
     },
     {
       "id": "tue:988671",
@@ -256,7 +230,7 @@
       "source": "TU/e",
       "deadline": "2026-12-20",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
+      "last_verified": "2026-12-05T14:25:56+00:00"
     },
     {
       "id": "tue:989670",
@@ -269,7 +243,7 @@
       "source": "TU/e",
       "deadline": "2026-12-11",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
+      "last_verified": "2026-12-05T14:25:56+00:00"
     },
     {
       "id": "tue:989684",
@@ -282,7 +256,7 @@
       "source": "TU/e",
       "deadline": "2026-12-11",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
+      "last_verified": "2026-12-05T14:25:56+00:00"
     },
     {
       "id": "tue:991163",
@@ -295,7 +269,7 @@
       "source": "TU/e",
       "deadline": "2026-12-16",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
+      "last_verified": "2026-12-05T14:25:56+00:00"
     },
     {
       "id": "tue:992039",
@@ -308,7 +282,7 @@
       "source": "TU/e",
       "deadline": "2026-12-17",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
+      "last_verified": "2026-12-05T14:25:56+00:00"
     },
     {
       "id": "tue:992846",
@@ -321,7 +295,7 @@
       "source": "TU/e",
       "deadline": "2026-12-19",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
+      "last_verified": "2026-12-05T14:25:56+00:00"
     },
     {
       "id": "tue:993020",
@@ -334,7 +308,7 @@
       "source": "TU/e",
       "deadline": "2026-12-19",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
+      "last_verified": "2026-12-05T14:25:56+00:00"
     },
     {
       "id": "tue:993022",
@@ -347,7 +321,7 @@
       "source": "TU/e",
       "deadline": "2026-12-19",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
+      "last_verified": "2026-12-05T14:25:56+00:00"
     },
     {
       "id": "tue:993719",
@@ -360,7 +334,7 @@
       "source": "TU/e",
       "deadline": "2027-01-03",
       "first_seen": "2026-12-04T05:59:46+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
+      "last_verified": "2026-12-05T14:25:56+00:00"
     },
     {
       "id": "tue:994060",
@@ -373,7 +347,7 @@
       "source": "TU/e",
       "deadline": "2026-12-13",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
+      "last_verified": "2026-12-05T14:25:56+00:00"
     },
     {
       "id": "tue:995635",
@@ -386,7 +360,7 @@
       "source": "TU/e",
       "deadline": "2026-12-27",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
+      "last_verified": "2026-12-05T14:25:56+00:00"
     },
     {
       "id": "tue:997006",
@@ -399,7 +373,7 @@
       "source": "TU/e",
       "deadline": "2027-01-03",
       "first_seen": "2026-12-01T23:56:56+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
+      "last_verified": "2026-12-05T14:25:56+00:00"
     },
     {
       "id": "tue:997007",
@@ -412,7 +386,7 @@
       "source": "TU/e",
       "deadline": "2027-01-03",
       "first_seen": "2026-12-01T23:56:56+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
+      "last_verified": "2026-12-05T14:25:56+00:00"
     },
     {
       "id": "tue:997009",
@@ -425,7 +399,7 @@
       "source": "TU/e",
       "deadline": "2027-03-01",
       "first_seen": "2026-12-01T23:56:56+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
+      "last_verified": "2026-12-05T14:25:56+00:00"
     },
     {
       "id": "tue:997021",
@@ -438,7 +412,72 @@
       "source": "TU/e",
       "deadline": "2027-03-01",
       "first_seen": "2026-12-01T23:56:56+00:00",
-      "last_verified": "2026-12-04T05:59:46+00:00"
+      "last_verified": "2026-12-05T14:25:56+00:00"
+    },
+    {
+      "id": "tue:997320",
+      "title": "PhD in Hybrid Observers for Neuromorphic and High-Performance State Estimation",
+      "city": "Eindhoven",
+      "country": "NL",
+      "kind": "phd",
+      "url": "https://tue.varbi.com/en/what:job/jobID:997320/",
+      "institution": "Eindhoven University of Technology",
+      "source": "TU/e",
+      "deadline": "2027-01-10",
+      "first_seen": "2026-12-05T14:25:56+00:00",
+      "last_verified": "2026-12-05T14:25:56+00:00"
+    },
+    {
+      "id": "tue:997821",
+      "title": "PhD on Hardware-Accelerated Edge AI",
+      "city": "Eindhoven",
+      "country": "NL",
+      "kind": "phd",
+      "url": "https://tue.varbi.com/en/what:job/jobID:997821/",
+      "institution": "Eindhoven University of Technology",
+      "source": "TU/e",
+      "deadline": "2027-01-04",
+      "first_seen": "2026-12-05T14:25:56+00:00",
+      "last_verified": "2026-12-05T14:25:56+00:00"
+    },
+    {
+      "id": "tue:998616",
+      "title": "PhD In Multi-Physics Modelling of Atrial Fibrillation and Thrombus Formation",
+      "city": "Eindhoven",
+      "country": "NL",
+      "kind": "phd",
+      "url": "https://tue.varbi.com/en/what:job/jobID:998616/",
+      "institution": "Eindhoven University of Technology",
+      "source": "TU/e",
+      "deadline": "2027-01-05",
+      "first_seen": "2026-12-05T14:25:56+00:00",
+      "last_verified": "2026-12-05T14:25:56+00:00"
+    },
+    {
+      "id": "tue:998617",
+      "title": "PhD in Probes and imaging workflows for super-resolution analysis of biological and synthetic nanoparticles",
+      "city": "Eindhoven",
+      "country": "NL",
+      "kind": "phd",
+      "url": "https://tue.varbi.com/en/what:job/jobID:998617/",
+      "institution": "Eindhoven University of Technology",
+      "source": "TU/e",
+      "deadline": "2027-01-30",
+      "first_seen": "2026-12-05T14:25:56+00:00",
+      "last_verified": "2026-12-05T14:25:56+00:00"
+    },
+    {
+      "id": "tue:998618",
+      "title": "PhD in Super-Resolution microscopy of clinical biopsies for AI-driven precision medicine",
+      "city": "Eindhoven",
+      "country": "NL",
+      "kind": "phd",
+      "url": "https://tue.varbi.com/en/what:job/jobID:998618/",
+      "institution": "Eindhoven University of Technology",
+      "source": "TU/e",
+      "deadline": "2027-01-30",
+      "first_seen": "2026-12-05T14:25:56+00:00",
+      "last_verified": "2026-12-05T14:25:56+00:00"
     }
   ]
 }
