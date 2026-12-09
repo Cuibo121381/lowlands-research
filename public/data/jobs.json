@@ -1,39 +1,26 @@
 {
-  "updated_at": "2026-12-08T16:48:08+00:00",
+  "updated_at": "2026-12-09T19:00:50+00:00",
   "sources": [
     {
       "name": "TU/e",
       "url": "https://tue.varbi.com/en/",
       "status": "ok",
-      "checked_at": "2026-12-08T16:48:08+00:00"
+      "checked_at": "2026-12-09T19:00:50+00:00"
     },
     {
       "name": "Werken voor Nederland",
       "url": "https://www.werkenvoornederland.nl/vacatures",
       "status": "ok",
-      "checked_at": "2026-12-08T16:48:08+00:00"
+      "checked_at": "2026-12-09T19:00:50+00:00"
     },
     {
       "name": "INSPIRE Jobs",
       "url": "https://inspirehep.net/jobs",
       "status": "ok",
-      "checked_at": "2026-12-08T16:48:08+00:00"
+      "checked_at": "2026-12-09T19:00:50+00:00"
     }
   ],
   "jobs": [
-    {
-      "id": "gov:rivm-2026-5489",
-      "title": "Post-doc: Data scientist cellular & humoral immunology",
-      "city": "Bilthoven",
-      "institution": "RIVM",
-      "country": "NL",
-      "kind": "postdoc",
-      "url": "https://www.werkenvoornederland.nl/vacatures/post-doc-data-scientist-cellular-humoral-immunology-RIVM-2026-5489",
-      "source": "Werken voor Nederland",
-      "deadline": "2026-12-08",
-      "first_seen": "2026-11-30T09:41:26+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
-    },
     {
       "id": "gov:rivm-2026-5829",
       "title": "Post-doc: Bacteriële tekenoverdraagbare infectieziekten",
@@ -45,7 +32,7 @@
       "source": "Werken voor Nederland",
       "deadline": "2026-12-16",
       "first_seen": "2026-12-04T05:59:46+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
     },
     {
       "id": "inspire:3213122",
@@ -59,7 +46,7 @@
       "deadline": "2026-12-15",
       "field": "hep-ex hep-ph",
       "first_seen": "2026-11-30T09:41:26+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
     },
     {
       "id": "inspire:3227335",
@@ -73,7 +60,7 @@
       "deadline": "2026-12-15",
       "field": "astro-ph",
       "first_seen": "2026-11-30T09:41:26+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
     },
     {
       "id": "inspire:3230869",
@@ -87,7 +74,46 @@
       "deadline": "2026-12-16",
       "field": "hep-th",
       "first_seen": "2026-11-30T09:41:26+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
+    },
+    {
+      "id": "tue:1000189",
+      "title": "PostDoc In Agentic AI and Clinical Data Infrastructures",
+      "city": "Eindhoven",
+      "country": "NL",
+      "kind": "postdoc",
+      "url": "https://tue.varbi.com/en/what:job/jobID:1000189/",
+      "institution": "Eindhoven University of Technology",
+      "source": "TU/e",
+      "deadline": "2027-01-03",
+      "first_seen": "2026-12-09T19:00:50+00:00",
+      "last_verified": "2026-12-09T19:00:50+00:00"
+    },
+    {
+      "id": "tue:1000263",
+      "title": "PhD In Next-Generation Mechanistic/AI (hybrid) Modeling for Coronary Artery Disease",
+      "city": "Eindhoven",
+      "country": "NL",
+      "kind": "phd",
+      "url": "https://tue.varbi.com/en/what:job/jobID:1000263/",
+      "institution": "Eindhoven University of Technology",
+      "source": "TU/e",
+      "deadline": "2027-01-03",
+      "first_seen": "2026-12-09T19:00:50+00:00",
+      "last_verified": "2026-12-09T19:00:50+00:00"
+    },
+    {
+      "id": "tue:1000270",
+      "title": "PhD In AI-Driven Decision Support for Cardiac Surgery",
+      "city": "Eindhoven",
+      "country": "NL",
+      "kind": "phd",
+      "url": "https://tue.varbi.com/en/what:job/jobID:1000270/",
+      "institution": "Eindhoven University of Technology",
+      "source": "TU/e",
+      "deadline": "2027-01-03",
+      "first_seen": "2026-12-09T19:00:50+00:00",
+      "last_verified": "2026-12-09T19:00:50+00:00"
     },
     {
       "id": "tue:902277",
@@ -100,7 +126,7 @@
       "source": "TU/e",
       "deadline": "2026-12-13",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
     },
     {
       "id": "tue:965041",
@@ -113,7 +139,7 @@
       "source": "TU/e",
       "deadline": "2026-12-31",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
     },
     {
       "id": "tue:979548",
@@ -126,7 +152,7 @@
       "source": "TU/e",
       "deadline": "2026-12-13",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
     },
     {
       "id": "tue:982275",
@@ -139,7 +165,7 @@
       "source": "TU/e",
       "deadline": "2026-12-15",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
     },
     {
       "id": "tue:982290",
@@ -152,7 +178,7 @@
       "source": "TU/e",
       "deadline": "2026-12-15",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
     },
     {
       "id": "tue:987064",
@@ -165,7 +191,7 @@
       "source": "TU/e",
       "deadline": "2027-01-15",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
     },
     {
       "id": "tue:988634",
@@ -178,7 +204,7 @@
       "source": "TU/e",
       "deadline": "2026-12-20",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
     },
     {
       "id": "tue:988671",
@@ -191,7 +217,7 @@
       "source": "TU/e",
       "deadline": "2026-12-20",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
     },
     {
       "id": "tue:989670",
@@ -204,7 +230,7 @@
       "source": "TU/e",
       "deadline": "2026-12-11",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
     },
     {
       "id": "tue:989684",
@@ -217,7 +243,7 @@
       "source": "TU/e",
       "deadline": "2026-12-11",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
     },
     {
       "id": "tue:991163",
@@ -230,7 +256,7 @@
       "source": "TU/e",
       "deadline": "2026-12-16",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
     },
     {
       "id": "tue:992039",
@@ -243,7 +269,7 @@
       "source": "TU/e",
       "deadline": "2026-12-17",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
     },
     {
       "id": "tue:992846",
@@ -256,7 +282,7 @@
       "source": "TU/e",
       "deadline": "2026-12-19",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
     },
     {
       "id": "tue:993020",
@@ -269,7 +295,7 @@
       "source": "TU/e",
       "deadline": "2026-12-19",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
     },
     {
       "id": "tue:993022",
@@ -282,7 +308,7 @@
       "source": "TU/e",
       "deadline": "2026-12-19",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
     },
     {
       "id": "tue:993719",
@@ -295,7 +321,7 @@
       "source": "TU/e",
       "deadline": "2027-01-03",
       "first_seen": "2026-12-04T05:59:46+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
     },
     {
       "id": "tue:994060",
@@ -308,7 +334,7 @@
       "source": "TU/e",
       "deadline": "2026-12-13",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
     },
     {
       "id": "tue:995635",
@@ -321,7 +347,7 @@
       "source": "TU/e",
       "deadline": "2026-12-27",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
     },
     {
       "id": "tue:997006",
@@ -334,7 +360,7 @@
       "source": "TU/e",
       "deadline": "2027-01-03",
       "first_seen": "2026-12-01T23:56:56+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
     },
     {
       "id": "tue:997007",
@@ -347,7 +373,7 @@
       "source": "TU/e",
       "deadline": "2027-01-03",
       "first_seen": "2026-12-01T23:56:56+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
     },
     {
       "id": "tue:997009",
@@ -360,7 +386,7 @@
       "source": "TU/e",
       "deadline": "2027-03-01",
       "first_seen": "2026-12-01T23:56:56+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
     },
     {
       "id": "tue:997021",
@@ -373,7 +399,7 @@
       "source": "TU/e",
       "deadline": "2027-03-01",
       "first_seen": "2026-12-01T23:56:56+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
     },
     {
       "id": "tue:997320",
@@ -386,7 +412,7 @@
       "source": "TU/e",
       "deadline": "2027-01-10",
       "first_seen": "2026-12-05T14:25:56+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
     },
     {
       "id": "tue:997821",
@@ -399,7 +425,7 @@
       "source": "TU/e",
       "deadline": "2027-01-04",
       "first_seen": "2026-12-05T14:25:56+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
     },
     {
       "id": "tue:998616",
@@ -412,7 +438,7 @@
       "source": "TU/e",
       "deadline": "2027-01-05",
       "first_seen": "2026-12-05T14:25:56+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
     },
     {
       "id": "tue:998617",
@@ -425,7 +451,7 @@
       "source": "TU/e",
       "deadline": "2027-01-30",
       "first_seen": "2026-12-05T14:25:56+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
     },
     {
       "id": "tue:998618",
@@ -438,7 +464,7 @@
       "source": "TU/e",
       "deadline": "2027-01-30",
       "first_seen": "2026-12-05T14:25:56+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
     },
     {
       "id": "tue:999039",
@@ -451,7 +477,7 @@
       "source": "TU/e",
       "deadline": "2027-01-31",
       "first_seen": "2026-12-07T17:06:13+00:00",
-      "last_verified": "2026-12-08T16:48:08+00:00"
+      "last_verified": "2026-12-09T19:00:50+00:00"
     }
   ]
 }
