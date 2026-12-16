@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-14T22:47:03+00:00",
+  "updated_at": "2026-12-16T01:16:53+00:00",
   "sources": [
     {
       "name": "TU/e",
       "url": "https://tue.varbi.com/en/",
       "status": "ok",
-      "checked_at": "2026-12-14T22:47:03+00:00"
+      "checked_at": "2026-12-16T01:16:53+00:00"
     },
     {
       "name": "Werken voor Nederland",
       "url": "https://www.werkenvoornederland.nl/vacatures",
       "status": "ok",
-      "checked_at": "2026-12-14T22:47:03+00:00"
+      "checked_at": "2026-12-16T01:16:53+00:00"
     },
     {
       "name": "INSPIRE Jobs",
       "url": "https://inspirehep.net/jobs",
       "status": "ok",
-      "checked_at": "2026-12-14T22:47:03+00:00"
+      "checked_at": "2026-12-16T01:16:53+00:00"
     }
   ],
   "jobs": [
@@ -32,35 +32,7 @@
       "source": "Werken voor Nederland",
       "deadline": "2026-12-16",
       "first_seen": "2026-12-04T05:59:46+00:00",
-      "last_verified": "2026-12-14T22:47:03+00:00"
-    },
-    {
-      "id": "inspire:3213122",
-      "title": "Postdoc position on QCD and proton structure with LHC neutrinos",
-      "institution": "Nikhef",
-      "city": "Amsterdam",
-      "country": "NL",
-      "kind": "postdoc",
-      "url": "https://jobs.nikhef.nl/jobs/postdoc-position-on-qcd-and-proton-structure-with-lhc-neutrinos-1344494/",
-      "source": "INSPIRE Jobs",
-      "deadline": "2026-12-15",
-      "field": "hep-ex hep-ph",
-      "first_seen": "2026-11-30T09:41:26+00:00",
-      "last_verified": "2026-12-14T22:47:03+00:00"
-    },
-    {
-      "id": "inspire:3227335",
-      "title": "Postdoctoral Researcher in Cosmic Ray and Neutrino Astrophysics (GRAPPA, UvA)",
-      "institution": "University of Amsterdam",
-      "city": "Amsterdam",
-      "country": "NL",
-      "kind": "postdoc",
-      "url": "https://werkenbij.uva.nl/en/vacancies/postdoctoral-researcher-in-cosmic-ray-and-neutrino-astrophysics-grappa-uva-netherlands-15642",
-      "source": "INSPIRE Jobs",
-      "deadline": "2026-12-15",
-      "field": "astro-ph",
-      "first_seen": "2026-11-30T09:41:26+00:00",
-      "last_verified": "2026-12-14T22:47:03+00:00"
+      "last_verified": "2026-12-16T01:16:53+00:00"
     },
     {
       "id": "inspire:3230869",
@@ -74,7 +46,7 @@
       "deadline": "2026-12-16",
       "field": "hep-th",
       "first_seen": "2026-11-30T09:41:26+00:00",
-      "last_verified": "2026-12-14T22:47:03+00:00"
+      "last_verified": "2026-12-16T01:16:53+00:00"
     },
     {
       "id": "tue:1000189",
@@ -87,7 +59,7 @@
       "source": "TU/e",
       "deadline": "2027-01-03",
       "first_seen": "2026-12-09T19:00:50+00:00",
-      "last_verified": "2026-12-14T22:47:03+00:00"
+      "last_verified": "2026-12-16T01:16:53+00:00"
     },
     {
       "id": "tue:1000263",
@@ -100,7 +72,7 @@
       "source": "TU/e",
       "deadline": "2027-01-03",
       "first_seen": "2026-12-09T19:00:50+00:00",
-      "last_verified": "2026-12-14T22:47:03+00:00"
+      "last_verified": "2026-12-16T01:16:53+00:00"
     },
     {
       "id": "tue:1000270",
@@ -113,7 +85,7 @@
       "source": "TU/e",
       "deadline": "2027-01-03",
       "first_seen": "2026-12-09T19:00:50+00:00",
-      "last_verified": "2026-12-14T22:47:03+00:00"
+      "last_verified": "2026-12-16T01:16:53+00:00"
     },
     {
       "id": "tue:965041",
@@ -126,7 +98,7 @@
       "source": "TU/e",
       "deadline": "2026-12-31",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-14T22:47:03+00:00"
+      "last_verified": "2026-12-16T01:16:53+00:00"
     },
     {
       "id": "tue:966540",
@@ -139,33 +111,7 @@
       "source": "TU/e",
       "deadline": "2027-01-03",
       "first_seen": "2026-12-11T22:01:51+00:00",
-      "last_verified": "2026-12-14T22:47:03+00:00"
-    },
-    {
-      "id": "tue:982275",
-      "title": "Postdoc on Implementation of serial ED for protein crystals on a unique ultracold electron source",
-      "city": "Eindhoven",
-      "country": "NL",
-      "kind": "postdoc",
-      "url": "https://tue.varbi.com/en/what:job/jobID:982275/",
-      "institution": "Eindhoven University of Technology",
-      "source": "TU/e",
-      "deadline": "2026-12-15",
-      "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-14T22:47:03+00:00"
-    },
-    {
-      "id": "tue:982290",
-      "title": "PhD in Photonic Sensors for Light-Starved Applications",
-      "city": "Eindhoven",
-      "country": "NL",
-      "kind": "phd",
-      "url": "https://tue.varbi.com/en/what:job/jobID:982290/",
-      "institution": "Eindhoven University of Technology",
-      "source": "TU/e",
-      "deadline": "2026-12-15",
-      "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-14T22:47:03+00:00"
+      "last_verified": "2026-12-16T01:16:53+00:00"
     },
     {
       "id": "tue:987064",
@@ -178,7 +124,7 @@
       "source": "TU/e",
       "deadline": "2027-01-15",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-14T22:47:03+00:00"
+      "last_verified": "2026-12-16T01:16:53+00:00"
     },
     {
       "id": "tue:988634",
@@ -191,7 +137,7 @@
       "source": "TU/e",
       "deadline": "2026-12-20",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-14T22:47:03+00:00"
+      "last_verified": "2026-12-16T01:16:53+00:00"
     },
     {
       "id": "tue:988671",
@@ -204,7 +150,7 @@
       "source": "TU/e",
       "deadline": "2026-12-20",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-14T22:47:03+00:00"
+      "last_verified": "2026-12-16T01:16:53+00:00"
     },
     {
       "id": "tue:991163",
@@ -217,7 +163,7 @@
       "source": "TU/e",
       "deadline": "2026-12-16",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-14T22:47:03+00:00"
+      "last_verified": "2026-12-16T01:16:53+00:00"
     },
     {
       "id": "tue:992039",
@@ -230,7 +176,7 @@
       "source": "TU/e",
       "deadline": "2026-12-17",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-14T22:47:03+00:00"
+      "last_verified": "2026-12-16T01:16:53+00:00"
     },
     {
       "id": "tue:992846",
@@ -243,7 +189,7 @@
       "source": "TU/e",
       "deadline": "2026-12-19",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-14T22:47:03+00:00"
+      "last_verified": "2026-12-16T01:16:53+00:00"
     },
     {
       "id": "tue:993020",
@@ -256,7 +202,7 @@
       "source": "TU/e",
       "deadline": "2026-12-19",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-14T22:47:03+00:00"
+      "last_verified": "2026-12-16T01:16:53+00:00"
     },
     {
       "id": "tue:993022",
@@ -269,7 +215,7 @@
       "source": "TU/e",
       "deadline": "2026-12-19",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-14T22:47:03+00:00"
+      "last_verified": "2026-12-16T01:16:53+00:00"
     },
     {
       "id": "tue:993719",
@@ -282,7 +228,7 @@
       "source": "TU/e",
       "deadline": "2027-01-03",
       "first_seen": "2026-12-04T05:59:46+00:00",
-      "last_verified": "2026-12-14T22:47:03+00:00"
+      "last_verified": "2026-12-16T01:16:53+00:00"
     },
     {
       "id": "tue:995635",
@@ -295,7 +241,7 @@
       "source": "TU/e",
       "deadline": "2026-12-27",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-14T22:47:03+00:00"
+      "last_verified": "2026-12-16T01:16:53+00:00"
     },
     {
       "id": "tue:997006",
@@ -308,7 +254,7 @@
       "source": "TU/e",
       "deadline": "2027-01-03",
       "first_seen": "2026-12-01T23:56:56+00:00",
-      "last_verified": "2026-12-14T22:47:03+00:00"
+      "last_verified": "2026-12-16T01:16:53+00:00"
     },
     {
       "id": "tue:997007",
@@ -321,7 +267,7 @@
       "source": "TU/e",
       "deadline": "2027-01-03",
       "first_seen": "2026-12-01T23:56:56+00:00",
-      "last_verified": "2026-12-14T22:47:03+00:00"
+      "last_verified": "2026-12-16T01:16:53+00:00"
     },
     {
       "id": "tue:997009",
@@ -334,7 +280,7 @@
       "source": "TU/e",
       "deadline": "2027-03-01",
       "first_seen": "2026-12-01T23:56:56+00:00",
-      "last_verified": "2026-12-14T22:47:03+00:00"
+      "last_verified": "2026-12-16T01:16:53+00:00"
     },
     {
       "id": "tue:997021",
@@ -347,7 +293,7 @@
       "source": "TU/e",
       "deadline": "2027-03-01",
       "first_seen": "2026-12-01T23:56:56+00:00",
-      "last_verified": "2026-12-14T22:47:03+00:00"
+      "last_verified": "2026-12-16T01:16:53+00:00"
     },
     {
       "id": "tue:997320",
@@ -360,7 +306,7 @@
       "source": "TU/e",
       "deadline": "2027-01-10",
       "first_seen": "2026-12-05T14:25:56+00:00",
-      "last_verified": "2026-12-14T22:47:03+00:00"
+      "last_verified": "2026-12-16T01:16:53+00:00"
     },
     {
       "id": "tue:997821",
@@ -373,7 +319,7 @@
       "source": "TU/e",
       "deadline": "2027-01-04",
       "first_seen": "2026-12-05T14:25:56+00:00",
-      "last_verified": "2026-12-14T22:47:03+00:00"
+      "last_verified": "2026-12-16T01:16:53+00:00"
     },
     {
       "id": "tue:998616",
@@ -386,7 +332,7 @@
       "source": "TU/e",
       "deadline": "2027-01-05",
       "first_seen": "2026-12-05T14:25:56+00:00",
-      "last_verified": "2026-12-14T22:47:03+00:00"
+      "last_verified": "2026-12-16T01:16:53+00:00"
     },
     {
       "id": "tue:998617",
@@ -399,7 +345,7 @@
       "source": "TU/e",
       "deadline": "2027-01-30",
       "first_seen": "2026-12-05T14:25:56+00:00",
-      "last_verified": "2026-12-14T22:47:03+00:00"
+      "last_verified": "2026-12-16T01:16:53+00:00"
     },
     {
       "id": "tue:998618",
@@ -412,7 +358,7 @@
       "source": "TU/e",
       "deadline": "2027-01-30",
       "first_seen": "2026-12-05T14:25:56+00:00",
-      "last_verified": "2026-12-14T22:47:03+00:00"
+      "last_verified": "2026-12-16T01:16:53+00:00"
     },
     {
       "id": "tue:999039",
@@ -425,7 +371,7 @@
       "source": "TU/e",
       "deadline": "2027-01-31",
       "first_seen": "2026-12-07T17:06:13+00:00",
-      "last_verified": "2026-12-14T22:47:03+00:00"
+      "last_verified": "2026-12-16T01:16:53+00:00"
     }
   ]
 }
