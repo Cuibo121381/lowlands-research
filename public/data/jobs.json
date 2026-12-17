@@ -1,53 +1,26 @@
 {
-  "updated_at": "2026-12-16T16:01:33+00:00",
+  "updated_at": "2026-12-17T11:43:32+00:00",
   "sources": [
     {
       "name": "TU/e",
       "url": "https://tue.varbi.com/en/",
       "status": "ok",
-      "checked_at": "2026-12-16T16:01:33+00:00"
+      "checked_at": "2026-12-17T11:43:32+00:00"
     },
     {
       "name": "Werken voor Nederland",
       "url": "https://www.werkenvoornederland.nl/vacatures",
       "status": "ok",
-      "checked_at": "2026-12-16T16:01:33+00:00"
+      "checked_at": "2026-12-17T11:43:32+00:00"
     },
     {
       "name": "INSPIRE Jobs",
       "url": "https://inspirehep.net/jobs",
       "status": "ok",
-      "checked_at": "2026-12-16T16:01:33+00:00"
+      "checked_at": "2026-12-17T11:43:32+00:00"
     }
   ],
   "jobs": [
-    {
-      "id": "gov:rivm-2026-5829",
-      "title": "Post-doc: Bacteriële tekenoverdraagbare infectieziekten",
-      "city": "Bilthoven",
-      "institution": "RIVM",
-      "country": "NL",
-      "kind": "postdoc",
-      "url": "https://www.werkenvoornederland.nl/vacatures/post-doc-bacteriele-tekenoverdraagbare-infectieziekten-RIVM-2026-5829",
-      "source": "Werken voor Nederland",
-      "deadline": "2026-12-16",
-      "first_seen": "2026-12-04T05:59:46+00:00",
-      "last_verified": "2026-12-16T16:01:33+00:00"
-    },
-    {
-      "id": "inspire:3230869",
-      "title": "Simons Fellow in Celestial Holography",
-      "institution": "University of Amsterdam",
-      "city": "Amsterdam",
-      "country": "NL",
-      "kind": "postdoc",
-      "url": "https://werkenbij.uva.nl/en/vacancies/simons-postdoctoral-position-in-celestial-holography-netherlands-15641",
-      "source": "INSPIRE Jobs",
-      "deadline": "2026-12-16",
-      "field": "hep-th",
-      "first_seen": "2026-11-30T09:41:26+00:00",
-      "last_verified": "2026-12-16T16:01:33+00:00"
-    },
     {
       "id": "tue:1000189",
       "title": "PostDoc In Agentic AI and Clinical Data Infrastructures",
@@ -59,7 +32,7 @@
       "source": "TU/e",
       "deadline": "2027-01-03",
       "first_seen": "2026-12-09T19:00:50+00:00",
-      "last_verified": "2026-12-16T16:01:33+00:00"
+      "last_verified": "2026-12-17T11:43:32+00:00"
     },
     {
       "id": "tue:1000263",
@@ -72,7 +45,7 @@
       "source": "TU/e",
       "deadline": "2027-01-03",
       "first_seen": "2026-12-09T19:00:50+00:00",
-      "last_verified": "2026-12-16T16:01:33+00:00"
+      "last_verified": "2026-12-17T11:43:32+00:00"
     },
     {
       "id": "tue:1000270",
@@ -85,7 +58,7 @@
       "source": "TU/e",
       "deadline": "2027-01-03",
       "first_seen": "2026-12-09T19:00:50+00:00",
-      "last_verified": "2026-12-16T16:01:33+00:00"
+      "last_verified": "2026-12-17T11:43:32+00:00"
     },
     {
       "id": "tue:1002827",
@@ -98,7 +71,7 @@
       "source": "TU/e",
       "deadline": "2027-01-17",
       "first_seen": "2026-12-16T16:01:33+00:00",
-      "last_verified": "2026-12-16T16:01:33+00:00"
+      "last_verified": "2026-12-17T11:43:32+00:00"
     },
     {
       "id": "tue:1002896",
@@ -111,7 +84,7 @@
       "source": "TU/e",
       "deadline": "2027-01-17",
       "first_seen": "2026-12-16T16:01:33+00:00",
-      "last_verified": "2026-12-16T16:01:33+00:00"
+      "last_verified": "2026-12-17T11:43:32+00:00"
     },
     {
       "id": "tue:1002929",
@@ -124,7 +97,7 @@
       "source": "TU/e",
       "deadline": "2027-01-17",
       "first_seen": "2026-12-16T16:01:33+00:00",
-      "last_verified": "2026-12-16T16:01:33+00:00"
+      "last_verified": "2026-12-17T11:43:32+00:00"
     },
     {
       "id": "tue:1003088",
@@ -137,7 +110,72 @@
       "source": "TU/e",
       "deadline": "2027-01-16",
       "first_seen": "2026-12-16T16:01:33+00:00",
-      "last_verified": "2026-12-16T16:01:33+00:00"
+      "last_verified": "2026-12-17T11:43:32+00:00"
+    },
+    {
+      "id": "tue:1003385",
+      "title": "Postdoc In Vision-Action Models for Industrial Robotic Manipulation",
+      "city": "Eindhoven",
+      "country": "NL",
+      "kind": "postdoc",
+      "url": "https://tue.varbi.com/en/what:job/jobID:1003385/",
+      "institution": "Eindhoven University of Technology",
+      "source": "TU/e",
+      "deadline": "2027-01-17",
+      "first_seen": "2026-12-17T11:43:32+00:00",
+      "last_verified": "2026-12-17T11:43:32+00:00"
+    },
+    {
+      "id": "tue:1003395",
+      "title": "PhD in Operations Management for net-zero freight transport optimization",
+      "city": "Eindhoven",
+      "country": "NL",
+      "kind": "phd",
+      "url": "https://tue.varbi.com/en/what:job/jobID:1003395/",
+      "institution": "Eindhoven University of Technology",
+      "source": "TU/e",
+      "deadline": "2027-01-17",
+      "first_seen": "2026-12-17T11:43:32+00:00",
+      "last_verified": "2026-12-17T11:43:32+00:00"
+    },
+    {
+      "id": "tue:1003402",
+      "title": "PhD in Photochemical Synthesis and Recycling of Sustainable Polymers",
+      "city": "Eindhoven",
+      "country": "NL",
+      "kind": "phd",
+      "url": "https://tue.varbi.com/en/what:job/jobID:1003402/",
+      "institution": "Eindhoven University of Technology",
+      "source": "TU/e",
+      "deadline": "2027-01-17",
+      "first_seen": "2026-12-17T11:43:32+00:00",
+      "last_verified": "2026-12-17T11:43:32+00:00"
+    },
+    {
+      "id": "tue:1003408",
+      "title": "Postdoc on the influence of vibrational excitation in plasma etch processes",
+      "city": "Eindhoven",
+      "country": "NL",
+      "kind": "postdoc",
+      "url": "https://tue.varbi.com/en/what:job/jobID:1003408/",
+      "institution": "Eindhoven University of Technology",
+      "source": "TU/e",
+      "deadline": "2027-01-17",
+      "first_seen": "2026-12-17T11:43:32+00:00",
+      "last_verified": "2026-12-17T11:43:32+00:00"
+    },
+    {
+      "id": "tue:1003555",
+      "title": "PhD Coordinator (0.8 – 1.0 FTE)",
+      "city": "Eindhoven",
+      "country": "NL",
+      "kind": "phd",
+      "url": "https://tue.varbi.com/en/what:job/jobID:1003555/",
+      "institution": "Eindhoven University of Technology",
+      "source": "TU/e",
+      "deadline": "2027-01-17",
+      "first_seen": "2026-12-17T11:43:32+00:00",
+      "last_verified": "2026-12-17T11:43:32+00:00"
     },
     {
       "id": "tue:965041",
@@ -150,7 +188,7 @@
       "source": "TU/e",
       "deadline": "2026-12-31",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-16T16:01:33+00:00"
+      "last_verified": "2026-12-17T11:43:32+00:00"
     },
     {
       "id": "tue:966540",
@@ -163,7 +201,7 @@
       "source": "TU/e",
       "deadline": "2027-01-03",
       "first_seen": "2026-12-11T22:01:51+00:00",
-      "last_verified": "2026-12-16T16:01:33+00:00"
+      "last_verified": "2026-12-17T11:43:32+00:00"
     },
     {
       "id": "tue:987064",
@@ -176,7 +214,7 @@
       "source": "TU/e",
       "deadline": "2027-01-15",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-16T16:01:33+00:00"
+      "last_verified": "2026-12-17T11:43:32+00:00"
     },
     {
       "id": "tue:988634",
@@ -189,7 +227,7 @@
       "source": "TU/e",
       "deadline": "2026-12-20",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-16T16:01:33+00:00"
+      "last_verified": "2026-12-17T11:43:32+00:00"
     },
     {
       "id": "tue:988671",
@@ -202,20 +240,7 @@
       "source": "TU/e",
       "deadline": "2026-12-20",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-16T16:01:33+00:00"
-    },
-    {
-      "id": "tue:991163",
-      "title": "PhD in Intelligent Gate Drivers for Silicon Carbide Power Semiconductors",
-      "city": "Eindhoven",
-      "country": "NL",
-      "kind": "phd",
-      "url": "https://tue.varbi.com/en/what:job/jobID:991163/",
-      "institution": "Eindhoven University of Technology",
-      "source": "TU/e",
-      "deadline": "2026-12-16",
-      "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-16T16:01:33+00:00"
+      "last_verified": "2026-12-17T11:43:32+00:00"
     },
     {
       "id": "tue:992039",
@@ -228,7 +253,7 @@
       "source": "TU/e",
       "deadline": "2026-12-17",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-16T16:01:33+00:00"
+      "last_verified": "2026-12-17T11:43:32+00:00"
     },
     {
       "id": "tue:992846",
@@ -241,7 +266,7 @@
       "source": "TU/e",
       "deadline": "2026-12-19",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-16T16:01:33+00:00"
+      "last_verified": "2026-12-17T11:43:32+00:00"
     },
     {
       "id": "tue:993020",
@@ -254,7 +279,7 @@
       "source": "TU/e",
       "deadline": "2026-12-19",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-16T16:01:33+00:00"
+      "last_verified": "2026-12-17T11:43:32+00:00"
     },
     {
       "id": "tue:993022",
@@ -267,7 +292,7 @@
       "source": "TU/e",
       "deadline": "2026-12-19",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-16T16:01:33+00:00"
+      "last_verified": "2026-12-17T11:43:32+00:00"
     },
     {
       "id": "tue:993719",
@@ -280,7 +305,7 @@
       "source": "TU/e",
       "deadline": "2027-01-03",
       "first_seen": "2026-12-04T05:59:46+00:00",
-      "last_verified": "2026-12-16T16:01:33+00:00"
+      "last_verified": "2026-12-17T11:43:32+00:00"
     },
     {
       "id": "tue:995635",
@@ -293,7 +318,7 @@
       "source": "TU/e",
       "deadline": "2026-12-27",
       "first_seen": "2026-11-30T09:22:15+00:00",
-      "last_verified": "2026-12-16T16:01:33+00:00"
+      "last_verified": "2026-12-17T11:43:32+00:00"
     },
     {
       "id": "tue:997006",
@@ -306,7 +331,7 @@
       "source": "TU/e",
       "deadline": "2027-01-03",
       "first_seen": "2026-12-01T23:56:56+00:00",
-      "last_verified": "2026-12-16T16:01:33+00:00"
+      "last_verified": "2026-12-17T11:43:32+00:00"
     },
     {
       "id": "tue:997007",
@@ -319,7 +344,7 @@
       "source": "TU/e",
       "deadline": "2027-01-03",
       "first_seen": "2026-12-01T23:56:56+00:00",
-      "last_verified": "2026-12-16T16:01:33+00:00"
+      "last_verified": "2026-12-17T11:43:32+00:00"
     },
     {
       "id": "tue:997009",
@@ -332,7 +357,7 @@
       "source": "TU/e",
       "deadline": "2027-03-01",
       "first_seen": "2026-12-01T23:56:56+00:00",
-      "last_verified": "2026-12-16T16:01:33+00:00"
+      "last_verified": "2026-12-17T11:43:32+00:00"
     },
     {
       "id": "tue:997021",
@@ -345,7 +370,7 @@
       "source": "TU/e",
       "deadline": "2027-03-01",
       "first_seen": "2026-12-01T23:56:56+00:00",
-      "last_verified": "2026-12-16T16:01:33+00:00"
+      "last_verified": "2026-12-17T11:43:32+00:00"
     },
     {
       "id": "tue:997320",
@@ -358,7 +383,7 @@
       "source": "TU/e",
       "deadline": "2027-01-10",
       "first_seen": "2026-12-05T14:25:56+00:00",
-      "last_verified": "2026-12-16T16:01:33+00:00"
+      "last_verified": "2026-12-17T11:43:32+00:00"
     },
     {
       "id": "tue:997821",
@@ -371,7 +396,7 @@
       "source": "TU/e",
       "deadline": "2027-01-04",
       "first_seen": "2026-12-05T14:25:56+00:00",
-      "last_verified": "2026-12-16T16:01:33+00:00"
+      "last_verified": "2026-12-17T11:43:32+00:00"
     },
     {
       "id": "tue:998616",
@@ -384,7 +409,7 @@
       "source": "TU/e",
       "deadline": "2027-01-05",
       "first_seen": "2026-12-05T14:25:56+00:00",
-      "last_verified": "2026-12-16T16:01:33+00:00"
+      "last_verified": "2026-12-17T11:43:32+00:00"
     },
     {
       "id": "tue:998617",
@@ -397,7 +422,7 @@
       "source": "TU/e",
       "deadline": "2027-01-30",
       "first_seen": "2026-12-05T14:25:56+00:00",
-      "last_verified": "2026-12-16T16:01:33+00:00"
+      "last_verified": "2026-12-17T11:43:32+00:00"
     },
     {
       "id": "tue:998618",
@@ -410,7 +435,7 @@
       "source": "TU/e",
       "deadline": "2027-01-30",
       "first_seen": "2026-12-05T14:25:56+00:00",
-      "last_verified": "2026-12-16T16:01:33+00:00"
+      "last_verified": "2026-12-17T11:43:32+00:00"
     },
     {
       "id": "tue:999039",
@@ -423,7 +448,7 @@
       "source": "TU/e",
       "deadline": "2027-01-31",
       "first_seen": "2026-12-07T17:06:13+00:00",
-      "last_verified": "2026-12-16T16:01:33+00:00"
+      "last_verified": "2026-12-17T11:43:32+00:00"
     }
   ]
 }
